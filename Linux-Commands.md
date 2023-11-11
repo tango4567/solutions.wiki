@@ -17,7 +17,7 @@ Linux Commands
 |Installing [UFW](https://wiki.ubuntu.com/UncomplicatedFirewall)|`sudo apt install ufw`|
 |All currently available<br>[UFW](https://wiki.ubuntu.com/UncomplicatedFirewall) application profiles|`sudo ufw app list`|
 |Installing phpmyadmin with<br>required php packages|`sudo apt install phpmyadmin php-mbstring php-zip php-gd php-json php-curl`|
-|||
+|Enable phpmyadmin|1. You need to add phpmyadmin to the apache configuration:<br>`sudo nano /etc/apache2/apache2.conf`<br> 2. Add phpmyadmin config to the file at last<br>`Include /etc/phpmyadmin/apache.conf`<br> 3. Restart Apache2<br>`sudo service apache2 restart`|
 |||
 |||
 |||
