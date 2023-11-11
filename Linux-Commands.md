@@ -13,10 +13,10 @@ Linux Commands
 |Change file permission (ugo)<br>u=users, g=groups, o=others|`sudo chmod ugo=rwx XXXX`<br>(XXX need to replace with your file or folder name)|
 |List with details|`ls -l`|
 |Active Internet connections|`sudo netstat`|
-|||
-|||
-|||
-|||
+|To remove|`sudo apt autoremove`|
+|Installing [UFW](https://wiki.ubuntu.com/UncomplicatedFirewall)|`sudo apt install ufw`|
+|All currently available<br>[UFW](https://wiki.ubuntu.com/UncomplicatedFirewall) application profiles|`sudo ufw app list`|
+|Installing phpmyadmin with<br>required php packages|`sudo apt install phpmyadmin php-mbstring php-zip php-gd php-json php-curl`|
 |||
 |||
 |||
